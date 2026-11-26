@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#160c28"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Nightly Reset"><title>Nightly Reset – Challenge</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png">
 <style>
-:root{--panel:#211433;--text:#f4eaff;--muted:#c2afd8;--purple:#b76aff;--mint:#75e5c2;--border:#7443a0;--shadow:0 0 26px #9b4ce52b}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#321d51 0,#10091e 50%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif}button,input{font:inherit}.wrap{max-width:1040px;margin:auto;padding:16px}header{border:1px solid var(--border);border-radius:24px;overflow:hidden;background:#160d27;box-shadow:var(--shadow)}.hero{width:100%;display:block;max-height:300px;object-fit:cover;object-position:center 42%}.headtext{padding:18px;text-align:center}h1{font-size:clamp(28px,6vw,52px);margin:0;letter-spacing:.04em}.subtitle{color:#d8b8ff;letter-spacing:.12em;font-size:.8rem}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.stat{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:12px;text-align:center;box-shadow:var(--shadow)}.stat b{font-size:1.4rem;display:block;color:var(--mint)}.stat span{font-size:.75rem;color:var(--muted)}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.card{background:linear-gradient(160deg,var(--panel),#1a1029);border:1px solid var(--border);border-radius:20px;padding:16px;box-shadow:var(--shadow);margin-bottom:14px}.card h2{font-size:1.05rem;margin:0 0 10px}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.calendarHead button,.btn{background:#392454;color:var(--text);border:1px solid #9562c7;border-radius:10px;padding:8px 12px;cursor:pointer}button:hover{filter:brightness(1.2)}.month{font-weight:800}.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:10px}.weekday,.day{text-align:center;padding:7px 2px;font-size:.78rem}.weekday{color:var(--muted)}.day{color:var(--text);min-height:44px;border:1px solid #4c3469;border-radius:10px;background:#1a1029;cursor:pointer;position:relative}.day.dim{opacity:.35}.day.selected{outline:2px solid var(--purple);background:#492769}.day.today{border-color:var(--mint)}.dots{font-size:9px;color:var(--mint);height:12px;letter-spacing:2px}.day.status{background:#423052}.task{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px solid #47315c}.task:last-child{border:0}.task input{width:19px;height:19px;accent-color:var(--mint);margin-top:1px}.task.done span{text-decoration:line-through;color:#b4a0c8}.sectionHint{color:var(--muted);font-size:.78rem;margin:-4px 0 8px}.bar{height:8px;background:#46335d;border-radius:99px;overflow:hidden;margin:6px 0 10px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--mint));width:0%}.pill{border:1px solid #8c5bb7;color:#e8ccff;border-radius:99px;padding:4px 8px;font-size:.72rem}select{background:#251536;color:var(--text);border:1px solid var(--border);padding:9px;border-radius:10px}.reward{background:linear-gradient(120deg,#35204d,#1c1430);border:1px dashed #ae7ae1;border-radius:14px;padding:12px;margin-top:8px}.reward.locked{opacity:.5}.notice{color:var(--muted);font-size:.78rem}.footer{text-align:center;color:var(--muted);padding:16px}.hidden{display:none}.actions{display:flex;flex-wrap:wrap;gap:8px}.actions button{font-size:.8rem}@media(max-width:740px){.layout{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.wrap{padding:10px}.hero{max-height:230px}}@media print{body{background:white;color:#111}.card,header,.stat{box-shadow:none;background:white;color:#111;border-color:#aaa}button,.actions{display:none}}
+:root{--panel:#211433;--text:#f4eaff;--muted:#c2afd8;--purple:#b76aff;--mint:#75e5c2;--border:#7443a0;--shadow:0 0 26px #9b4ce52b}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#321d51 0,#10091e 50%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}.wrap{max-width:1040px;margin:auto;padding:16px}header{border:1px solid var(--border);border-radius:24px;overflow:hidden;background:#160d27;box-shadow:var(--shadow)}.hero{width:100%;height:auto;display:block;aspect-ratio:1024/356;max-height:300px;object-fit:cover;object-position:top}.headtext{padding:18px;text-align:center}h1{font-size:clamp(28px,6vw,52px);margin:0;letter-spacing:.04em}.subtitle{color:#d8b8ff;letter-spacing:.12em;font-size:.8rem}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.stat{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:12px;text-align:center;box-shadow:var(--shadow)}.stat b{font-size:1.4rem;display:block;color:var(--mint)}.stat span{font-size:.8rem;color:var(--muted)}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.card{background:linear-gradient(160deg,var(--panel),#1a1029);border:1px solid var(--border);border-radius:20px;padding:16px;box-shadow:var(--shadow);margin-bottom:14px}.card h2{font-size:1.05rem;margin:0 0 10px}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.calendarHead button,.btn{background:#392454;color:var(--text);border:1px solid #9562c7;border-radius:10px;padding:8px 14px;min-height:44px;min-width:44px;cursor:pointer}button:hover{filter:brightness(1.2)}.month{font-weight:800}.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:10px}.weekday,.day{text-align:center;padding:7px 2px;font-size:.95rem}.weekday{color:var(--muted)}.day{color:var(--text);min-height:50px;border:1px solid #4c3469;border-radius:10px;background:#1a1029;cursor:pointer;position:relative}.day.dim{opacity:.35}.day.selected{outline:2px solid var(--purple);background:#492769}.day.today{border-color:var(--mint)}.dots{display:block;font-size:11px;color:var(--mint);height:15px;letter-spacing:2px}.day.full{border-color:var(--mint);background:#1d2a3a}.day.status{background:#423052}.task{display:flex;align-items:center;gap:12px;padding:12px 0;min-height:50px;cursor:pointer;font-size:1.05rem;line-height:1.3;border-bottom:1px solid #47315c}.task:last-child{border:0}.task input{width:26px;height:26px;flex:none;accent-color:var(--mint);margin:0}.task input:disabled+span{opacity:.5}.task.done span{text-decoration:line-through;color:#b4a0c8}.sectionHint{color:var(--muted);font-size:.85rem;margin:-4px 0 8px}.bar{height:8px;background:#46335d;border-radius:99px;overflow:hidden;margin:6px 0 10px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--mint));width:0%}.pill{border:1px solid #8c5bb7;color:#e8ccff;border-radius:99px;padding:4px 10px;font-size:.85rem}select{background:#251536;color:var(--text);border:1px solid var(--border);padding:9px;border-radius:10px;min-height:44px}.reward{background:linear-gradient(120deg,#35204d,#1c1430);border:1px dashed #ae7ae1;border-radius:14px;padding:12px;margin-top:8px}.reward.locked{opacity:.5}.notice{color:var(--muted);font-size:.9rem}.footer{text-align:center;color:var(--muted);padding:16px}.hidden{display:none}.actions{display:flex;flex-wrap:wrap;gap:8px}.actions button{font-size:.9rem}@media(max-width:740px){.layout{grid-template-columns:1fr}.stats{gap:6px;margin:10px 0}.stat{padding:8px 3px;border-radius:12px}.stat span{font-size:.7rem}.wrap{padding:10px}.headtext{padding:10px 12px}.headtext h1,.subtitle{display:none}.headtext p{margin:0;font-size:.95rem}}.daycard{border-width:2px}.daycard.other{border-style:dashed;border-color:var(--mint)}#daylabel{font-size:1.35rem;display:block}summary{cursor:pointer;font-weight:700;padding:8px 0}details[open] summary{margin-bottom:8px}#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,200%);background:#2c1a45;border:2px solid var(--mint);border-radius:16px;padding:14px 18px;font-weight:700;font-size:1.1rem;text-align:center;box-shadow:0 8px 30px #000a;transition:transform .35s;width:max-content;max-width:90vw;z-index:10;white-space:pre-line;pointer-events:none}#toast.show{transform:translate(-50%,0)}button,label,select,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}@media(prefers-reduced-motion:reduce){#toast{transition:none}}@media print{#toast{display:none}body{background:white;color:#111}.card,header,.stat{box-shadow:none;background:white;color:#111;border-color:#aaa}button,.actions{display:none}}
 </style></head><body><main class="wrap"><header><img class="hero" src="img/header.webp" width="1024" height="400" alt="Wolf under moonlight"><div class="headtext"><h1>🌙 NIGHTLY RESET</h1><div class="subtitle">YOUR EVENING · YOUR RULES · YOUR PACK</div><p>Ein guter Tag beginnt mit einem entspannten Abend. Krallen einfahren, Kopf ausschalten. 🐾</p></div></header>
 <div class="stats"><div class="stat"><b id="xp">0</b><span>✨ XP gesamt</span></div><div class="stat"><b id="streak">0</b><span>🔥 Selfcare-Streak</span></div><div class="stat"><b id="schoolstreak">0</b><span>🎒 Schul-Streak</span></div><div class="stat"><b id="daysdone">0</b><span>🌕 Reset-Tage</span></div></div>
-<div class="layout"><section><div class="card"><div class="row calendarHead"><button id="prev">←</button><span class="month" id="monthlabel"></span><button id="next">→</button></div><div class="cal" id="calendar"></div><p class="notice">Tippe einen Tag an, um ihn zu bearbeiten. Selfcare zählt täglich; School nur Mo–Fr. Krankheit/Ferien pausieren die Schulroutine ohne Streak-Abzug.</p></div><div class="card"><h2>📅 Tagesmodus</h2><div class="row"><label for="status">Ausnahme / Tagesstatus</label><select id="status"><option value="normal">Normaler Tag</option><option value="sick">🤒 Krank – School pausiert</option><option value="vacation">🌴 Ferien – School pausiert</option><option value="free">🛌 Frei / kein Schultag</option></select></div><p class="notice">Status wird für den ausgewählten Tag gespeichert.</p></div><div class="card"><h2>🐺 01 — SELFCARE & BODY RESET</h2><p class="sectionHint">TIME TO SHED THE DAY, NOT YOUR IDENTITY.</p><div id="personal"></div><div class="row"><span class="notice" id="pcount"></span><span class="pill" id="pbadge">+20 XP</span></div><div class="bar"><i id="pbar"></i></div></div><div class="card" id="schoolcard"><h2>🎒 02 — SCHOOL & TOMORROW RESET</h2><p class="sectionHint">PACK YOUR STUFF. SAVE YOUR FUTURE SELF.</p><div id="school"></div><div class="row"><span class="notice" id="scount"></span><span class="pill" id="sbadge">+30 XP</span></div><div class="bar"><i id="sbar"></i></div></div></section>
-<aside><div class="card"><h2>🏆 Deine Rewards</h2><p class="sectionHint">Kleine Erfolge, keine Perfektion. XP für erledigte Routinen.</p><div id="rewards"></div></div><div class="card"><h2>🌌 Pack Stats</h2><p id="statsline"></p><img src="img/poster.webp" width="1024" height="1536" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Nightly Reset Poster"><p class="notice">Stay wild. Stay you. 💜</p></div><div class="card"><h2>⚙️ Deine Daten</h2><div class="actions"><button class="btn" id="backup">Backup exportieren</button><button class="btn" id="restore">Backup importieren</button><button class="btn" id="resetday">Ausgewählten Tag zurücksetzen</button></div><p class="notice">Alles bleibt lokal in diesem Browser. Exportiere gelegentlich ein Backup, besonders bei Gerätewechsel.</p><input type="file" id="fileinput" accept="application/json" class="hidden"></div></aside></div><div class="footer">Stay wild. Stay you. 🐾 · Du musst nicht perfekt sein. Hauptsache, du kümmerst dich um dich.</div></main>
+<div class="layout"><section><div class="card daycard" id="daycard"><div class="row"><div><b id="daylabel"></b><span class="notice" id="daydate"></span></div><button class="btn hidden" id="gotoday">↩ Zurück zu heute</button></div><p class="notice hidden" id="futurenote">Dieser Tag kommt erst noch – abhaken kannst du ihn, wenn es so weit ist. 🐾</p></div><div class="card"><h2>🐺 01 — SELFCARE & BODY RESET</h2><p class="sectionHint">TIME TO SHED THE DAY, NOT YOUR IDENTITY.</p><div id="personal"></div><div class="row"><span class="notice" id="pcount"></span><span class="pill" id="pbadge">+20 XP</span></div><div class="bar"><i id="pbar"></i></div></div><div class="card" id="schoolcard"><h2>🎒 02 — SCHOOL & TOMORROW RESET</h2><p class="sectionHint">PACK YOUR STUFF. SAVE YOUR FUTURE SELF.</p><div id="school"></div><div class="row"><span class="notice" id="scount"></span><span class="pill" id="sbadge">+30 XP</span></div><div class="bar"><i id="sbar"></i></div></div><div class="card"><div class="row calendarHead"><button id="prev" aria-label="Vorheriger Monat">←</button><span class="month" id="monthlabel"></span><button id="next" aria-label="Nächster Monat">→</button></div><div class="cal" id="calendar"></div><p class="notice">Tippe einen Tag an, um ihn anzusehen oder nachzutragen. ⭐ = alles geschafft. Selfcare zählt täglich; School nur Mo–Fr. Krankheit/Ferien pausieren die Schulroutine ohne Streak-Abzug.</p></div><div class="card"><h2>📅 Tagesmodus</h2><div class="row"><label for="status">Ausnahme / Tagesstatus</label><select id="status"><option value="normal">Normaler Tag</option><option value="sick">🤒 Krank – School pausiert</option><option value="vacation">🌴 Ferien – School pausiert</option><option value="free">🛌 Frei / kein Schultag</option></select></div><p class="notice">Status wird für den ausgewählten Tag gespeichert.</p></div></section>
+<aside><div class="card"><h2>🏆 Deine Rewards</h2><p class="sectionHint">Kleine Erfolge, keine Perfektion. XP für erledigte Routinen.</p><div id="rewards"></div></div><div class="card"><h2>🌌 Pack Stats</h2><p id="statsline"></p><img src="img/poster.webp" width="1024" height="1536" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Nightly Reset Poster"><p class="notice">Stay wild. Stay you. 💜</p></div><details class="card"><summary>⚙️ Für Eltern: Backup &amp; Daten</summary><div class="actions"><button class="btn" id="backup">Backup exportieren</button><button class="btn" id="restore">Backup importieren</button><button class="btn" id="resetday">Ausgewählten Tag zurücksetzen</button></div><p class="notice">Alles bleibt lokal in diesem Browser. Exportiere gelegentlich ein Backup, besonders bei Gerätewechsel.</p><input type="file" id="fileinput" accept="application/json" class="hidden"></details></aside></div><div class="footer">Stay wild. Stay you. 🐾 · Du musst nicht perfekt sein. Hauptsache, du kümmerst dich um dich.</div></main><div id="toast" role="status" aria-live="polite"></div>
 <script>
 if (location.protocol.startsWith('http') && 'serviceWorker' in navigator) navigator.serviceWorker.register('./service-worker.js').catch(() => {});
 
@@ -35,7 +35,12 @@ const isEmpty = day => day.status === 'normal' && !day.p.length && !day.s.length
 function load() { try { return normalize(JSON.parse(localStorage.getItem(KEY))); } catch { return { days: {} }; } }
 
 let data = load();
-let selected = new Date(); selected.setHours(0, 0, 0, 0);
+const startOfToday = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+let selected = startOfToday();
+let view = new Date(selected.getFullYear(), selected.getMonth(), 1); // im Kalender angezeigter Monat
+const MILESTONES = [{ n: 3, title: '🌱 3-Day Sprout' }, { n: 7, title: '🐾 Pack Paw' }, { n: 14, title: '🌙 Moon Keeper' }, { n: 30, title: '🐺 Night Guardian' }];
+let toastTimer;
+function toast(msg) { const el = $('toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 3200); }
 
 const dateKey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 // peekDay liest nur; editDay legt den Eintrag an. Leere Einträge räumt save() wieder weg.
@@ -50,15 +55,20 @@ const schoolActive = (d, day) => isSchoolDay(d) && day.status === 'normal';
 const complete = (arr, total) => arr.length >= total;
 const xpDay = (day, d) => (complete(day.p, personalTasks.length) ? 20 : 0) + (schoolActive(d, day) && complete(day.s, schoolTasks.length) ? 30 : 0);
 
-function renderTasks(containerId, tasks, arr, kind) {
+function renderTasks(containerId, tasks, arr, kind, locked) {
   const c = $(containerId); c.innerHTML = '';
   tasks.forEach((task, i) => {
     const row = document.createElement('label'); row.className = 'task' + (arr.includes(i) ? ' done' : '');
-    const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = arr.includes(i);
+    const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = arr.includes(i); cb.disabled = locked;
     cb.addEventListener('change', () => {
-      const day = editDay(dateKey(selected));
+      const day = editDay(dateKey(selected)), wasDone = complete(day[kind], tasks.length), streakBefore = streak('p');
       if (cb.checked) { if (!day[kind].includes(i)) day[kind].push(i); } else day[kind] = day[kind].filter(x => x !== i);
       save(); render();
+      const msgs = [];
+      if (!wasDone && complete(day[kind], tasks.length)) msgs.push(kind === 'p' ? '🎉 Selfcare geschafft! +20 XP' : '🎒 Alles gepackt! +30 XP');
+      const st = streak('p');
+      MILESTONES.filter(m => streakBefore < m.n && st >= m.n).forEach(m => msgs.push('🏆 Neuer Reward: ' + m.title));
+      if (msgs.length) toast(msgs.join('\n'));
     });
     const span = document.createElement('span'); span.textContent = task;
     row.append(cb, span); c.append(row);
@@ -68,18 +78,19 @@ function renderTasks(containerId, tasks, arr, kind) {
 function renderCalendar() {
   const grid = $('calendar'); grid.innerHTML = '';
   ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'].forEach(w => { const e = document.createElement('div'); e.className = 'weekday'; e.textContent = w; grid.append(e); });
-  const y = selected.getFullYear(), m = selected.getMonth();
+  const y = view.getFullYear(), m = view.getMonth();
   const start = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate(), today = dateKey(new Date());
   for (let i = 0; i < start; i++) { const blank = document.createElement('div'); blank.className = 'day dim'; grid.append(blank); }
   for (let n = 1; n <= days; n++) {
     const d = new Date(y, m, n), k = dateKey(d), day = data.days[k];
     const el = document.createElement('button');
-    el.className = 'day' + (k === dateKey(selected) ? ' selected' : '') + (k === today ? ' today' : '') + (day && day.status !== 'normal' ? ' status' : '');
-    el.innerHTML = `<span class="num">${n}</span><span class="dots">${day && day.p.length ? '●' : ''}${day && day.s.length ? '●' : ''}</span>`;
-    el.onclick = () => { selected = d; render(); };
+    const full = day && complete(day.p, personalTasks.length) && (!schoolActive(d, day) || complete(day.s, schoolTasks.length));
+    el.className = 'day' + (k === dateKey(selected) ? ' selected' : '') + (k === today ? ' today' : '') + (day && day.status !== 'normal' ? ' status' : '') + (full ? ' full' : '');
+    el.innerHTML = `<span class="num">${n}</span><span class="dots">${full ? '⭐' : (day && day.p.length ? '●' : '') + (day && day.s.length ? '●' : '')}</span>`;
+    el.onclick = () => { selected = d; render(); scrollTo({ top: 0, behavior: 'smooth' }); };
     grid.append(el);
   }
-  $('monthlabel').textContent = selected.toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
+  $('monthlabel').textContent = view.toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
 }
 
 // Zählt rückwärts ab heute. Der heutige Tag darf noch offen sein, ohne die Serie zu beenden.
@@ -97,8 +108,7 @@ function streak(kind) {
 function renderRewards() {
   const totalXP = Object.entries(data.days).reduce((sum, [k, v]) => sum + xpDay(v, new Date(k + 'T12:00:00')), 0);
   const st = streak('p'), sst = streak('s');
-  const milestones = [{ n: 3, title: '🌱 3-Day Sprout' }, { n: 7, title: '🐾 Pack Paw' }, { n: 14, title: '🌙 Moon Keeper' }, { n: 30, title: '🐺 Night Guardian' }];
-  $('rewards').innerHTML = milestones.map(m => `<div class="reward ${st >= m.n ? '' : 'locked'}"><b>${m.title}</b><br><small>${m.n} Selfcare-Tage in Folge · ${st >= m.n ? 'Unlocked!' : 'Noch ' + (m.n - st) + ' Tage'}</small></div>`).join('');
+  $('rewards').innerHTML = MILESTONES.map(m => `<div class="reward ${st >= m.n ? '' : 'locked'}"><b>${m.title}</b><br><small>${m.n} Selfcare-Tage in Folge · ${st >= m.n ? 'Unlocked!' : 'Noch ' + (m.n - st) + ' Tage'}</small></div>`).join('');
   $('xp').textContent = totalXP; $('streak').textContent = st; $('schoolstreak').textContent = sst;
   $('daysdone').textContent = Object.values(data.days).filter(d => complete(d.p, personalTasks.length)).length;
   $('statsline').textContent = `${totalXP} XP gesammelt · ${Object.keys(data.days).length} Tage dokumentiert · Selfcare-Streak ${st} · School-Streak ${sst}`;
@@ -107,15 +117,21 @@ function renderRewards() {
 function render() {
   renderCalendar();
   const k = dateKey(selected), day = peekDay(k), d = new Date(k + 'T12:00:00');
+  const diff = Math.round((selected - startOfToday()) / 864e5), future = diff > 0;
+  $('daylabel').textContent = { '-1': 'Gestern', 0: 'Heute', 1: 'Morgen' }[diff] || selected.toLocaleDateString('de-DE', { weekday: 'long' });
+  $('daydate').textContent = selected.toLocaleDateString('de-DE', diff >= -1 && diff <= 1 ? { weekday: 'long', day: 'numeric', month: 'long' } : { day: 'numeric', month: 'long', year: 'numeric' });
+  $('daycard').classList.toggle('other', diff !== 0);
+  $('gotoday').classList.toggle('hidden', diff === 0);
+  $('futurenote').classList.toggle('hidden', !future);
   $('status').value = day.status;
-  renderTasks('personal', personalTasks, day.p, 'p');
+  renderTasks('personal', personalTasks, day.p, 'p', future);
   const schoolOn = schoolActive(d, day);
   $('schoolcard').classList.toggle('hidden', !schoolOn);
   $('pcount').textContent = `${day.p.length}/${personalTasks.length} erledigt`;
   $('pbar').style.width = (day.p.length / personalTasks.length * 100) + '%';
   $('pbadge').textContent = complete(day.p, personalTasks.length) ? '✨ +20 XP erreicht' : '+20 XP';
   if (schoolOn) {
-    renderTasks('school', schoolTasks, day.s, 's');
+    renderTasks('school', schoolTasks, day.s, 's', future);
     $('scount').textContent = `${day.s.length}/${schoolTasks.length} erledigt`;
     $('sbar').style.width = (day.s.length / schoolTasks.length * 100) + '%';
     $('sbadge').textContent = complete(day.s, schoolTasks.length) ? '🎒 +30 XP erreicht' : '+30 XP';
@@ -124,8 +140,13 @@ function render() {
 }
 
 $('status').onchange = e => { editDay(dateKey(selected)).status = e.target.value; save(); render(); };
-$('prev').onclick = () => { selected = new Date(selected.getFullYear(), selected.getMonth() - 1, 1); render(); };
-$('next').onclick = () => { selected = new Date(selected.getFullYear(), selected.getMonth() + 1, 1); render(); };
+$('prev').onclick = () => { view = new Date(view.getFullYear(), view.getMonth() - 1, 1); render(); };
+$('next').onclick = () => { view = new Date(view.getFullYear(), view.getMonth() + 1, 1); render(); };
+function goToday() { selected = startOfToday(); view = new Date(selected.getFullYear(), selected.getMonth(), 1); render(); }
+$('gotoday').onclick = goToday;
+// Die App bleibt auf dem Handy oft tagelang im Hintergrund offen: bei Tageswechsel auf heute springen.
+let shownOn = dateKey(new Date());
+document.addEventListener('visibilitychange', () => { if (!document.hidden && dateKey(new Date()) !== shownOn) { shownOn = dateKey(new Date()); goToday(); } });
 $('resetday').onclick = () => {
   if (!confirm('Alle Häkchen für diesen Tag entfernen?')) return;
   const day = editDay(dateKey(selected)); day.p = []; day.s = []; save(); render();
