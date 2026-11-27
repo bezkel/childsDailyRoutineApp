@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#160c28"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Nightly Reset"><title>Nightly Reset – Challenge</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png">
 <style>
-:root{--panel:#211433;--text:#f4eaff;--muted:#c2afd8;--purple:#b76aff;--mint:#75e5c2;--border:#7443a0;--shadow:0 0 26px #9b4ce52b}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#321d51 0,#10091e 50%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}.wrap{max-width:1040px;margin:auto;padding:16px}header{border:1px solid var(--border);border-radius:24px;overflow:hidden;background:#160d27;box-shadow:var(--shadow)}.hero{width:100%;height:auto;display:block;aspect-ratio:1024/356;max-height:300px;object-fit:cover;object-position:top}.headtext{padding:18px;text-align:center}h1{font-size:clamp(28px,6vw,52px);margin:0;letter-spacing:.04em}.subtitle{color:#d8b8ff;letter-spacing:.12em;font-size:.8rem}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.stat{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:12px;text-align:center;box-shadow:var(--shadow)}.stat b{font-size:1.4rem;display:block;color:var(--mint)}.stat span{font-size:.8rem;color:var(--muted)}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.card{background:linear-gradient(160deg,var(--panel),#1a1029);border:1px solid var(--border);border-radius:20px;padding:16px;box-shadow:var(--shadow);margin-bottom:14px}.card h2{font-size:1.05rem;margin:0 0 10px}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.calendarHead button,.btn{background:#392454;color:var(--text);border:1px solid #9562c7;border-radius:10px;padding:8px 14px;min-height:44px;min-width:44px;cursor:pointer}button:hover{filter:brightness(1.2)}.month{font-weight:800}.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:10px}.weekday,.day{text-align:center;padding:7px 2px;font-size:.95rem}.weekday{color:var(--muted)}.day{color:var(--text);min-height:50px;border:1px solid #4c3469;border-radius:10px;background:#1a1029;cursor:pointer;position:relative}.day.dim{opacity:.35}.day.selected{outline:2px solid var(--purple);background:#492769}.day.today{border-color:var(--mint)}.dots{display:block;font-size:11px;color:var(--mint);height:15px;letter-spacing:2px}.day.full{border-color:var(--mint);background:#1d2a3a}.day.status{background:#423052}.task{display:flex;align-items:center;gap:12px;padding:12px 0;min-height:50px;cursor:pointer;font-size:1.05rem;line-height:1.3;border-bottom:1px solid #47315c}.task:last-child{border:0}.task input{width:26px;height:26px;flex:none;accent-color:var(--mint);margin:0}.task input:disabled+span{opacity:.5}.task.done span{text-decoration:line-through;color:#b4a0c8}.sectionHint{color:var(--muted);font-size:.85rem;margin:-4px 0 8px}.bar{height:8px;background:#46335d;border-radius:99px;overflow:hidden;margin:6px 0 10px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--mint));width:0%}.pill{border:1px solid #8c5bb7;color:#e8ccff;border-radius:99px;padding:4px 10px;font-size:.85rem}select{background:#251536;color:var(--text);border:1px solid var(--border);padding:9px;border-radius:10px;min-height:44px}.reward{background:linear-gradient(120deg,#35204d,#1c1430);border:1px dashed #ae7ae1;border-radius:14px;padding:12px;margin-top:8px}.reward.locked{opacity:.5}.notice{color:var(--muted);font-size:.9rem}.footer{text-align:center;color:var(--muted);padding:16px}.hidden{display:none}.actions{display:flex;flex-wrap:wrap;gap:8px}.actions button{font-size:.9rem}@media(max-width:740px){.layout{grid-template-columns:1fr}.stats{gap:6px;margin:10px 0}.stat{padding:8px 3px;border-radius:12px}.stat span{font-size:.7rem}.wrap{padding:10px}.headtext{padding:10px 12px}.headtext h1,.subtitle{display:none}.headtext p{margin:0;font-size:.95rem}}.daycard{border-width:2px}.daycard.other{border-style:dashed;border-color:var(--mint)}#daylabel{font-size:1.35rem;display:block}summary{cursor:pointer;font-weight:700;padding:8px 0}details[open] summary{margin-bottom:8px}#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,200%);background:#2c1a45;border:2px solid var(--mint);border-radius:16px;padding:14px 18px;font-weight:700;font-size:1.1rem;text-align:center;box-shadow:0 8px 30px #000a;transition:transform .35s;width:max-content;max-width:90vw;z-index:10;white-space:pre-line;pointer-events:none}#toast.show{transform:translate(-50%,0)}button,label,select,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}@media(prefers-reduced-motion:reduce){#toast{transition:none}}@media print{#toast{display:none}body{background:white;color:#111}.card,header,.stat{box-shadow:none;background:white;color:#111;border-color:#aaa}button,.actions{display:none}}
+:root{--bg0:#10091e;--bg1:#321d51;--panel:#211433;--panel2:#1a1029;--raise:#392454;--sel:#492769;--line:#4c3469;--border:#7443a0;--edge:#9d6ad0;--soft:#e8ccff;--text:#f4eaff;--muted:#c2afd8;--purple:#b76aff;--mint:#75e5c2}:root{--shadow:0 0 26px color-mix(in srgb,var(--purple) 17%,transparent)}[data-theme=blood]{--bg0:#1a0a0c;--bg1:#4a1a1f;--panel:#2a1215;--panel2:#200d10;--raise:#4d2026;--sel:#6b2630;--line:#5c2e33;--border:#a04350;--edge:#d06a78;--soft:#ffd0d5;--text:#ffecee;--muted:#d8afb4;--purple:#ff6a7c;--mint:#ffc46b}[data-theme=forest]{--bg0:#0b1512;--bg1:#1d4034;--panel:#14261f;--panel2:#0f1d18;--raise:#244a3c;--sel:#2c6450;--line:#2f5547;--border:#43a07f;--edge:#6ad0a8;--soft:#ccffe8;--text:#eafff5;--muted:#afd8c6;--purple:#6affb9;--mint:#e5d575}[data-theme=aurora]{--bg0:#08121e;--bg1:#163a55;--panel:#10233a;--panel2:#0c1b2c;--raise:#1d4263;--sel:#235a85;--line:#2a4d6b;--border:#4388c0;--edge:#6ab4e8;--soft:#cceaff;--text:#eaf6ff;--muted:#afc8d8;--purple:#6ac8ff;--mint:#7dffb0}[data-theme=gold]{--bg0:#14110a;--bg1:#3d3216;--panel:#26200f;--panel2:#1c170b;--raise:#4a3d1c;--sel:#655222;--line:#55472a;--border:#a08843;--edge:#d4b660;--soft:#fff0c4;--text:#fff9e8;--muted:#d8cdaf;--purple:#ffcf5a;--mint:#b7a0ff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,var(--bg1) 0,var(--bg0) 50%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}.wrap{max-width:1040px;margin:auto;padding:16px}header{border:1px solid var(--border);border-radius:24px;overflow:hidden;background:var(--panel2);box-shadow:var(--shadow)}.hero{width:100%;height:auto;display:block;aspect-ratio:1024/356;max-height:300px;object-fit:cover;object-position:top}.headtext{padding:18px;text-align:center}h1{font-size:clamp(28px,6vw,52px);margin:0;letter-spacing:.04em}.subtitle{color:var(--soft);letter-spacing:.12em;font-size:.8rem}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.stat{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:12px;text-align:center;box-shadow:var(--shadow)}.stat b{font-size:1.4rem;display:block;color:var(--mint)}.stat span{font-size:.8rem;color:var(--muted)}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.layout>*{min-width:0}.card{background:linear-gradient(160deg,var(--panel),var(--panel2));border:1px solid var(--border);border-radius:20px;padding:16px;box-shadow:var(--shadow);margin-bottom:14px}.card h2{font-size:1.05rem;margin:0 0 10px}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.calendarHead button,.btn{background:var(--raise);color:var(--text);border:1px solid var(--edge);border-radius:10px;padding:8px 14px;min-height:44px;min-width:44px;cursor:pointer}button:hover{filter:brightness(1.2)}.month{font-weight:800}.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:10px}.weekday,.day{text-align:center;padding:7px 2px;font-size:.95rem}.weekday{color:var(--muted)}.day{color:var(--text);min-height:50px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);cursor:pointer;position:relative}.day.dim{opacity:.35}.day.selected{outline:2px solid var(--purple);background:var(--sel)}.day.today{border-color:var(--mint)}.dots{display:block;font-size:11px;color:var(--mint);height:15px;letter-spacing:2px}.day.full{border-color:var(--mint);background:color-mix(in srgb,var(--mint) 14%,var(--panel2))}.day.status{background:var(--raise)}.task{display:flex;align-items:center;gap:12px;padding:12px 0;min-height:50px;cursor:pointer;font-size:1.05rem;line-height:1.3;border-bottom:1px solid var(--line)}.task:last-child{border:0}.task input{width:26px;height:26px;flex:none;accent-color:var(--mint);margin:0}.task input:disabled+span{opacity:.5}.task.done span{text-decoration:line-through;color:var(--muted)}.sectionHint{color:var(--muted);font-size:.85rem;margin:-4px 0 8px}.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 10px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--mint));width:0%}.pill{border:1px solid var(--edge);color:var(--soft);border-radius:99px;padding:4px 10px;font-size:.85rem}select{background:var(--panel);color:var(--text);border:1px solid var(--border);padding:9px;border-radius:10px;min-height:44px;max-width:100%}.reward{background:linear-gradient(120deg,var(--raise),var(--panel2));border:1px dashed var(--edge);border-radius:14px;padding:12px;margin-top:8px}.reward.locked{opacity:.5}.notice{color:var(--muted);font-size:.9rem}.footer{text-align:center;color:var(--muted);padding:16px}.hidden{display:none}.actions{display:flex;flex-wrap:wrap;gap:8px}.actions button{font-size:.9rem}@media(max-width:740px){.layout{grid-template-columns:1fr}.stats{gap:6px;margin:10px 0}.stat{padding:8px 3px;border-radius:12px}.stat span{font-size:.7rem}.wrap{padding:10px}.headtext{display:none}.buddy{margin-top:10px}}.buddy{display:flex;align-items:center;gap:12px;margin:14px 0 0;padding:12px}.buddy .grow{flex:1;min-width:0}.buddy .bar{margin:6px 0 0}#rankname{font-size:1.15rem;display:block}.wolf{position:relative;width:64px;height:64px;border-radius:50%;border:2px solid var(--mint);background:var(--panel2);display:grid;place-items:center;font-size:30px;overflow:hidden;flex:none}.wolf::before{content:attr(data-icon)}.wolf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.wolf.big{width:min(240px,72%);height:auto;aspect-ratio:1;border-radius:24px;font-size:96px;margin:4px auto 12px}.shopitem{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.shopitem:last-child{border:0}.shopitem .grow{flex:1;min-width:0}.shopitem small{color:var(--muted);display:block}.swatch{width:28px;height:28px;border-radius:50%;border:2px solid var(--text);flex:none}.btn:disabled{opacity:.45;cursor:default;filter:none}.rank.current{border-style:solid;border-color:var(--mint)}.daycard{border-width:2px}.daycard.other{border-style:dashed;border-color:var(--mint)}#daylabel{font-size:1.35rem;display:block}summary{cursor:pointer;font-weight:700;padding:8px 0}details[open] summary{margin-bottom:8px}#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,200%);background:var(--raise);border:2px solid var(--mint);border-radius:16px;padding:14px 18px;font-weight:700;font-size:1.1rem;text-align:center;box-shadow:0 8px 30px #000a;transition:transform .35s;width:max-content;max-width:90vw;z-index:10;white-space:pre-line;pointer-events:none}#toast.show{transform:translate(-50%,0)}button,label,select,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}@media(prefers-reduced-motion:reduce){#toast{transition:none}}@media print{#toast{display:none}body{background:white;color:#111}.card,header,.stat{box-shadow:none;background:white;color:#111;border-color:#aaa}button,.actions{display:none}}
 </style></head><body><main class="wrap"><header><img class="hero" src="img/header.webp" width="1024" height="400" alt="Wolf under moonlight"><div class="headtext"><h1>🌙 NIGHTLY RESET</h1><div class="subtitle">YOUR EVENING · YOUR RULES · YOUR PACK</div><p>Ein guter Tag beginnt mit einem entspannten Abend. Krallen einfahren, Kopf ausschalten. 🐾</p></div></header>
+<div class="card buddy"><span class="wolf" id="wolfsmall"><img alt=""></span><div class="grow"><b id="rankname"></b><span class="notice" id="rankinfo"></span><div class="bar"><i id="rankbar"></i></div></div><span class="pill" id="stones" title="Moonstones"></span></div>
 <div class="stats"><div class="stat"><b id="xp">0</b><span>✨ XP gesamt</span></div><div class="stat"><b id="streak">0</b><span>🔥 Selfcare-Streak</span></div><div class="stat"><b id="schoolstreak">0</b><span>🎒 Schul-Streak</span></div><div class="stat"><b id="daysdone">0</b><span>🌕 Reset-Tage</span></div></div>
-<div class="layout"><section><div class="card daycard" id="daycard"><div class="row"><div><b id="daylabel"></b><span class="notice" id="daydate"></span></div><button class="btn hidden" id="gotoday">↩ Zurück zu heute</button></div><p class="notice hidden" id="futurenote">Dieser Tag kommt erst noch – abhaken kannst du ihn, wenn es so weit ist. 🐾</p></div><div class="card"><h2>🐺 01 — SELFCARE & BODY RESET</h2><p class="sectionHint">TIME TO SHED THE DAY, NOT YOUR IDENTITY.</p><div id="personal"></div><div class="row"><span class="notice" id="pcount"></span><span class="pill" id="pbadge">+20 XP</span></div><div class="bar"><i id="pbar"></i></div></div><div class="card" id="schoolcard"><h2>🎒 02 — SCHOOL & TOMORROW RESET</h2><p class="sectionHint">PACK YOUR STUFF. SAVE YOUR FUTURE SELF.</p><div id="school"></div><div class="row"><span class="notice" id="scount"></span><span class="pill" id="sbadge">+30 XP</span></div><div class="bar"><i id="sbar"></i></div></div><div class="card"><div class="row calendarHead"><button id="prev" aria-label="Vorheriger Monat">←</button><span class="month" id="monthlabel"></span><button id="next" aria-label="Nächster Monat">→</button></div><div class="cal" id="calendar"></div><p class="notice">Tippe einen Tag an, um ihn anzusehen oder nachzutragen. ⭐ = alles geschafft. Selfcare zählt täglich; School nur an Abenden vor einem Schultag (So–Do). Krankheit/Ferien pausieren die Schulroutine ohne Streak-Abzug.</p></div><div class="card"><h2>📅 Tagesmodus</h2><div class="row"><label for="status">Ausnahme / Tagesstatus</label><select id="status"><option value="normal">Normaler Tag</option><option value="sick">🤒 Krank – School pausiert</option><option value="vacation">🌴 Ferien – School pausiert</option><option value="free">🛌 Morgen frei – School pausiert</option></select></div><p class="notice">Status wird für den ausgewählten Tag gespeichert.</p></div></section>
-<aside><div class="card"><h2>🏆 Deine Rewards</h2><p class="sectionHint">Kleine Erfolge, keine Perfektion. XP für erledigte Routinen.</p><div id="rewards"></div></div><div class="card"><h2>🌌 Pack Stats</h2><p id="statsline"></p><img src="img/poster.webp" width="1024" height="1536" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Nightly Reset Poster"><p class="notice">Stay wild. Stay you. 💜</p></div><details class="card"><summary>⚙️ Für Eltern: Backup &amp; Daten</summary><div class="actions"><button class="btn" id="backup">Backup exportieren</button><button class="btn" id="restore">Backup importieren</button><button class="btn" id="resetday">Ausgewählten Tag zurücksetzen</button></div><p class="notice">Alles bleibt lokal in diesem Browser. Exportiere gelegentlich ein Backup, besonders bei Gerätewechsel.</p><input type="file" id="fileinput" accept="application/json" class="hidden"></details></aside></div><div class="footer">Stay wild. Stay you. 🐾 · Du musst nicht perfekt sein. Hauptsache, du kümmerst dich um dich.</div></main><div id="toast" role="status" aria-live="polite"></div>
+<div class="layout"><section><div class="card daycard" id="daycard"><div class="row"><div><b id="daylabel"></b><span class="notice" id="daydate"></span></div><button class="btn hidden" id="gotoday">↩ Zurück zu heute</button></div><p class="notice hidden" id="futurenote">Dieser Tag kommt erst noch – abhaken kannst du ihn, wenn es so weit ist. 🐾</p></div><div class="card"><h2>🐺 01 — SELFCARE & BODY RESET</h2><p class="sectionHint">TIME TO SHED THE DAY, NOT YOUR IDENTITY.</p><div id="personal"></div><div class="row"><span class="notice" id="pcount"></span><span class="pill" id="pbadge">+20 XP</span></div><div class="bar"><i id="pbar"></i></div></div><div class="card" id="schoolcard"><h2>🎒 02 — SCHOOL & TOMORROW RESET</h2><p class="sectionHint">PACK YOUR STUFF. SAVE YOUR FUTURE SELF.</p><div id="school"></div><div class="row"><span class="notice" id="scount"></span><span class="pill" id="sbadge">+30 XP</span></div><div class="bar"><i id="sbar"></i></div></div><div class="card"><div class="row calendarHead"><button id="prev" aria-label="Vorheriger Monat">←</button><span class="month" id="monthlabel"></span><button id="next" aria-label="Nächster Monat">→</button></div><div class="cal" id="calendar"></div><p class="notice">Tippe einen Tag an, um ihn anzusehen oder nachzutragen. ⭐ = alles geschafft, 🛡️ = Moon Shield. Selfcare zählt täglich; School nur an Abenden vor einem Schultag (So–Do). Krankheit/Ferien pausieren die Schulroutine ohne Streak-Abzug.</p></div><div class="card"><h2>📅 Tagesmodus</h2><div class="row"><label for="status">Ausnahme / Tagesstatus</label><select id="status"><option value="normal">Normaler Tag</option><option value="sick">🤒 Krank – School pausiert</option><option value="vacation">🌴 Ferien – School pausiert</option><option value="free">🛌 Morgen frei – School pausiert</option></select></div><p class="notice">Status wird für den ausgewählten Tag gespeichert.</p></div></section>
+<aside><div class="card"><h2>🐺 Dein Wolf</h2><p class="sectionHint">Mit jedem XP wächst dein Wolf. Dein Rang geht nie wieder verloren.</p><span class="wolf big" id="wolfbig"><img alt=""></span><div id="ranks"></div></div><div class="card"><h2>🌙 Moon Shop</h2><p class="sectionHint">Jedes XP bringt dir einen Moonstone 💎. Ausgeben kostet keinen Rang.</p><div id="shop"></div></div><div class="card"><h2>🏆 Deine Rewards</h2><p class="sectionHint">Kleine Erfolge, keine Perfektion. XP für erledigte Routinen.</p><div id="rewards"></div></div><div class="card"><h2>🌌 Pack Stats</h2><p id="statsline"></p><img src="img/poster.webp" width="1024" height="1536" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Nightly Reset Poster"><p class="notice">Stay wild. Stay you. 💜</p></div><details class="card"><summary>⚙️ Für Eltern: Backup &amp; Daten</summary><div class="actions"><button class="btn" id="backup">Backup exportieren</button><button class="btn" id="restore">Backup importieren</button><button class="btn" id="resetday">Ausgewählten Tag zurücksetzen</button></div><p class="notice">Alles bleibt lokal in diesem Browser. Exportiere gelegentlich ein Backup, besonders bei Gerätewechsel.</p><input type="file" id="fileinput" accept="application/json" class="hidden"></details></aside></div><div class="footer">Stay wild. Stay you. 🐾 · Du musst nicht perfekt sein. Hauptsache, du kümmerst dich um dich.</div></main><div id="toast" role="status" aria-live="polite"></div>
 <script>
 if (location.protocol.startsWith('http') && 'serviceWorker' in navigator) navigator.serviceWorker.register('./service-worker.js').catch(() => {});
 
@@ -16,6 +17,12 @@ const schoolTasks = ["Schulranzen für morgen richten", "Benötigte Bücher und 
 
 const KEY = 'nightlyResetChallenge_v1';
 const STATUSES = ['normal', 'sick', 'vacation', 'free'];
+// Ränge nach insgesamt gesammelten XP. Wolf-Bilder liegen als img/wolf-1.webp … wolf-6.webp;
+// solange eine Datei fehlt, zeigt die App das Symbol des Rangs.
+const RANKS = [{ xp: 0, name: 'Moon Pup', icon: '🐾' }, { xp: 200, name: 'Forest Stray', icon: '🌲' }, { xp: 600, name: 'Trail Tracker', icon: '👣' }, { xp: 1200, name: 'Night Hunter', icon: '🏹' }, { xp: 2000, name: 'Moon Wolf', icon: '🌙' }, { xp: 3000, name: 'Pack Alpha', icon: '👑' }];
+// Farben der Designs stehen im CSS unter [data-theme=…].
+const THEMES = [{ id: 'midnight', name: 'Midnight Purple', cost: 0, color: '#b76aff', bar: '#160c28' }, { id: 'blood', name: 'Blood Moon', cost: 150, color: '#ff6a7c', bar: '#200d10' }, { id: 'forest', name: 'Misty Forest', cost: 250, color: '#6affb9', bar: '#0f1d18' }, { id: 'aurora', name: 'Aurora', cost: 400, color: '#6ac8ff', bar: '#0c1b2c' }, { id: 'gold', name: 'Starlight Gold', cost: 600, color: '#ffcf5a', bar: '#1c170b' }];
+const SHIELD_COST = 120, SHIELD_MAX = 2;
 const $ = id => document.getElementById(id);
 
 // Bringt gespeicherte oder importierte Daten in eine garantiert gültige Form.
@@ -29,10 +36,18 @@ function normalize(raw) {
       if (!isEmpty(day)) days[k] = day;
     }
   }
-  return { days };
+  const r = raw || {}, ids = THEMES.map(x => x.id);
+  const themes = ['midnight', ...new Set(Array.isArray(r.themes) ? r.themes : [])].filter((id, i, a) => ids.includes(id) && a.indexOf(id) === i);
+  return {
+    days,
+    spent: Number.isFinite(r.spent) && r.spent > 0 ? Math.round(r.spent) : 0, // ausgegebene Moonstones
+    themes, theme: themes.includes(r.theme) ? r.theme : 'midnight',
+    shields: Number.isInteger(r.shields) ? Math.min(Math.max(r.shields, 0), SHIELD_MAX) : 0,
+    shielded: [...new Set(Array.isArray(r.shielded) ? r.shielded : [])].filter(k => /^\d{4}-\d{2}-\d{2}$/.test(k)), // per Moon Shield überbrückte Tage
+  };
 }
 const isEmpty = day => day.status === 'normal' && !day.p.length && !day.s.length;
-function load() { try { return normalize(JSON.parse(localStorage.getItem(KEY))); } catch { return { days: {} }; } }
+function load() { try { return normalize(JSON.parse(localStorage.getItem(KEY))); } catch { return normalize(null); } }
 
 let data = load();
 const startOfToday = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
@@ -54,6 +69,9 @@ function save() {
 const isSchoolNight = d => d.getDay() <= 4;
 const schoolActive = (d, day) => isSchoolNight(d) && day.status === 'normal';
 const complete = (arr, total) => arr.length >= total;
+const totalXP = () => Object.entries(data.days).reduce((sum, [k, v]) => sum + xpDay(v, new Date(k + 'T12:00:00')), 0);
+const stones = () => Math.max(0, totalXP() - data.spent);
+const rankIndex = xp => RANKS.reduce((best, r, i) => xp >= r.xp ? i : best, 0);
 const xpDay = (day, d) => (complete(day.p, personalTasks.length) ? 20 : 0) + (schoolActive(d, day) && complete(day.s, schoolTasks.length) ? 30 : 0);
 
 function renderTasks(containerId, tasks, arr, kind, locked) {
@@ -62,11 +80,13 @@ function renderTasks(containerId, tasks, arr, kind, locked) {
     const row = document.createElement('label'); row.className = 'task' + (arr.includes(i) ? ' done' : '');
     const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = arr.includes(i); cb.disabled = locked;
     cb.addEventListener('change', () => {
-      const day = editDay(dateKey(selected)), wasDone = complete(day[kind], tasks.length), streakBefore = streak('p');
+      const day = editDay(dateKey(selected)), wasDone = complete(day[kind], tasks.length), streakBefore = streak('p'), rankBefore = rankIndex(totalXP());
       if (cb.checked) { if (!day[kind].includes(i)) day[kind].push(i); } else day[kind] = day[kind].filter(x => x !== i);
       save(); render();
       const msgs = [];
       if (!wasDone && complete(day[kind], tasks.length)) msgs.push(kind === 'p' ? '🎉 Selfcare geschafft! +20 XP' : '🎒 Alles gepackt! +30 XP');
+      const rankNow = rankIndex(totalXP());
+      if (rankNow > rankBefore) msgs.push(`⬆️ Level up! Du bist jetzt ${RANKS[rankNow].name}`);
       const st = streak('p');
       MILESTONES.filter(m => streakBefore < m.n && st >= m.n).forEach(m => msgs.push('🏆 Neuer Reward: ' + m.title));
       if (msgs.length) toast(msgs.join('\n'));
@@ -87,32 +107,92 @@ function renderCalendar() {
     const el = document.createElement('button');
     const full = day && complete(day.p, personalTasks.length) && (!schoolActive(d, day) || complete(day.s, schoolTasks.length));
     el.className = 'day' + (k === dateKey(selected) ? ' selected' : '') + (k === today ? ' today' : '') + (day && day.status !== 'normal' ? ' status' : '') + (full ? ' full' : '');
-    el.innerHTML = `<span class="num">${n}</span><span class="dots">${full ? '⭐' : (day && day.p.length ? '●' : '') + (day && day.s.length ? '●' : '')}</span>`;
+    el.innerHTML = `<span class="num">${n}</span><span class="dots">${full ? '⭐' : data.shielded.includes(k) ? '🛡️' : (day && day.p.length ? '●' : '') + (day && day.s.length ? '●' : '')}</span>`;
     el.onclick = () => { selected = d; render(); scrollTo({ top: 0, behavior: 'smooth' }); };
     grid.append(el);
   }
   $('monthlabel').textContent = view.toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
 }
 
-// Zählt rückwärts ab heute. Der heutige Tag darf noch offen sein, ohne die Serie zu beenden.
+// Zählt rückwärts ab heute. Der heutige Tag darf noch offen sein, ohne die Serie zu beenden;
+// per Moon Shield überbrückte Tage zählen nicht mit, beenden die Serie aber auch nicht.
 function streak(kind) {
   let n = 0; const d = new Date(); d.setHours(0, 0, 0, 0);
   for (let i = 0; i < 3660; i++, d.setDate(d.getDate() - 1)) {
-    const day = peekDay(dateKey(d));
+    const k = dateKey(d), day = peekDay(k);
     if (kind === 's' && !schoolActive(d, day)) continue;
     const done = kind === 'p' ? complete(day.p, personalTasks.length) : complete(day.s, schoolTasks.length);
-    if (done) n++; else if (i > 0) break;
+    if (done) n++; else if (i > 0 && !data.shielded.includes(k)) break;
   }
   return n;
 }
 
+// Setzt vorhandene Moon Shields ein, wenn zwischen dem letzten geschafften Selfcare-Abend und heute
+// höchstens so viele Abende fehlen, wie Shields da sind. Gibt die Zahl der eingesetzten Shields zurück.
+function applyShields() {
+  const d = startOfToday(), gap = [];
+  for (let i = 0; i <= SHIELD_MAX && gap.length <= data.shields; i++) {
+    d.setDate(d.getDate() - 1);
+    const k = dateKey(d);
+    if (complete(peekDay(k).p, personalTasks.length) || data.shielded.includes(k)) {
+      if (!gap.length) return 0;
+      data.shielded.push(...gap); data.shields -= gap.length; save();
+      return gap.length;
+    }
+    gap.push(k);
+  }
+  return 0;
+}
+
+function applyTheme() {
+  document.documentElement.dataset.theme = data.theme;
+  document.querySelector('meta[name=theme-color]').content = THEMES.find(x => x.id === data.theme).bar;
+}
+
+let shownRank = -1;
+function renderGame() {
+  const xp = totalXP(), ri = rankIndex(xp), rank = RANKS[ri], next = RANKS[ri + 1], bal = stones();
+  $('rankname').textContent = `${rank.icon} ${rank.name}`;
+  $('rankinfo').textContent = next ? `Level ${ri + 1} · noch ${next.xp - xp} XP bis ${next.name}` : `Level ${ri + 1} · höchster Rang erreicht!`;
+  $('rankbar').style.width = (next ? (xp - rank.xp) / (next.xp - rank.xp) * 100 : 100) + '%';
+  $('stones').textContent = `💎 ${bal}`;
+  if (ri !== shownRank) {
+    shownRank = ri;
+    for (const id of ['wolfsmall', 'wolfbig']) {
+      const img = $(id).firstElementChild; $(id).dataset.icon = rank.icon;
+      img.hidden = true; img.onload = () => { img.hidden = false; }; img.onerror = () => { img.hidden = true; };
+      img.src = `img/wolf-${ri + 1}.webp`;
+    }
+  }
+  $('ranks').innerHTML = RANKS.map((r, i) => `<div class="reward rank ${i > ri ? 'locked' : ''} ${i === ri ? 'current' : ''}"><b>${r.icon} ${r.name}</b><br><small>Level ${i + 1} · ${i === ri ? 'Das bist du gerade' : i < ri ? 'Erreicht' : 'ab ' + r.xp + ' XP'}</small></div>`).join('');
+  const buy = (cost, label) => bal >= cost ? `💎 ${cost}` : `${label || 'Noch'} ${cost - bal} 💎`;
+  $('shop').innerHTML = `<div class="shopitem"><span class="swatch" style="display:grid;place-items:center;border:0;font-size:20px">🛡️</span><div class="grow"><b>Moon Shield</b><small>Rettet deine Streak, wenn du einen Abend verpasst. Du hast ${data.shields} von ${SHIELD_MAX}.</small></div><button class="btn" data-shield ${data.shields >= SHIELD_MAX || bal < SHIELD_COST ? 'disabled' : ''}>${data.shields >= SHIELD_MAX ? 'Voll' : buy(SHIELD_COST)}</button></div>`
+    + THEMES.map(th => {
+      const owned = data.themes.includes(th.id), active = data.theme === th.id;
+      return `<div class="shopitem"><span class="swatch" style="background:${th.color}"></span><div class="grow"><b>${th.name}</b><small>${active ? 'Dein aktuelles Design' : owned ? 'Freigeschaltet' : 'Design für die ganze App'}</small></div><button class="btn" data-pick="${th.id}" ${active || (!owned && bal < th.cost) ? 'disabled' : ''}>${active ? '✓ Aktiv' : owned ? 'Auswählen' : buy(th.cost)}</button></div>`;
+    }).join('');
+}
+$('shop').onclick = e => {
+  const btn = e.target.closest('button'); if (!btn || btn.disabled) return;
+  if ('shield' in btn.dataset) {
+    if (data.shields >= SHIELD_MAX || stones() < SHIELD_COST || !confirm(`Moon Shield für ${SHIELD_COST} 💎 kaufen?`)) return;
+    data.spent += SHIELD_COST; data.shields++; save(); render(); toast('🛡️ Moon Shield bereit!');
+    return;
+  }
+  const th = THEMES.find(x => x.id === btn.dataset.pick); if (!th) return;
+  if (!data.themes.includes(th.id)) {
+    if (stones() < th.cost || !confirm(`${th.name} für ${th.cost} 💎 freischalten?`)) return;
+    data.spent += th.cost; data.themes.push(th.id); toast(`✨ ${th.name} freigeschaltet!`);
+  }
+  data.theme = th.id; save(); applyTheme(); render();
+};
+
 function renderRewards() {
-  const totalXP = Object.entries(data.days).reduce((sum, [k, v]) => sum + xpDay(v, new Date(k + 'T12:00:00')), 0);
-  const st = streak('p'), sst = streak('s');
+  const xp = totalXP(), st = streak('p'), sst = streak('s');
   $('rewards').innerHTML = MILESTONES.map(m => `<div class="reward ${st >= m.n ? '' : 'locked'}"><b>${m.title}</b><br><small>${m.n} Selfcare-Tage in Folge · ${st >= m.n ? 'Unlocked!' : 'Noch ' + (m.n - st) + ' Tage'}</small></div>`).join('');
-  $('xp').textContent = totalXP; $('streak').textContent = st; $('schoolstreak').textContent = sst;
+  $('xp').textContent = xp; $('streak').textContent = st; $('schoolstreak').textContent = sst;
   $('daysdone').textContent = Object.values(data.days).filter(d => complete(d.p, personalTasks.length)).length;
-  $('statsline').textContent = `${totalXP} XP gesammelt · ${Object.keys(data.days).length} Tage dokumentiert · Selfcare-Streak ${st} · School-Streak ${sst}`;
+  $('statsline').textContent = `${xp} XP gesammelt · ${Object.keys(data.days).length} Tage dokumentiert · Selfcare-Streak ${st} · School-Streak ${sst}`;
 }
 
 function render() {
@@ -138,12 +218,14 @@ function render() {
     $('sbadge').textContent = complete(day.s, schoolTasks.length) ? '🎒 +30 XP erreicht' : '+30 XP';
   }
   renderRewards();
+  renderGame();
 }
 
 $('status').onchange = e => { editDay(dateKey(selected)).status = e.target.value; save(); render(); };
 $('prev').onclick = () => { view = new Date(view.getFullYear(), view.getMonth() - 1, 1); render(); };
 $('next').onclick = () => { view = new Date(view.getFullYear(), view.getMonth() + 1, 1); render(); };
-function goToday() { selected = startOfToday(); view = new Date(selected.getFullYear(), selected.getMonth(), 1); render(); }
+function useShields() { const n = applyShields(); if (n) toast(n > 1 ? `🛡️ ${n} Moon Shields haben deine Streak gerettet!` : '🛡️ Dein Moon Shield hat deine Streak gerettet!'); }
+function goToday() { selected = startOfToday(); view = new Date(selected.getFullYear(), selected.getMonth(), 1); useShields(); render(); }
 $('gotoday').onclick = goToday;
 // Die App bleibt auf dem Handy oft tagelang im Hintergrund offen: bei Tageswechsel auf heute springen.
 let shownOn = dateKey(new Date());
@@ -165,9 +247,11 @@ $('fileinput').onchange = e => {
     let imported; try { imported = JSON.parse(reader.result); } catch { return alert('Die Datei konnte nicht gelesen werden.'); }
     if (!imported || typeof imported.days !== 'object' || !imported.days) return alert('Backup-Datei nicht erkannt.');
     if (!confirm('Aktuellen Stand durch das Backup ersetzen?')) return;
-    data = normalize(imported); save(); render();
+    data = normalize(imported); save(); applyTheme(); render();
   };
   reader.readAsText(file);
 };
+applyTheme();
+useShields();
 render();
 </script></body></html>
